@@ -875,6 +875,7 @@
 | [0189-rotate-array](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0189-rotate-array/) | Medium |
 | [0204-count-primes](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0204-count-primes/) | Medium |
 | [0231-power-of-two](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0231-power-of-two/) | Easy |
+| [0233-number-of-digit-one](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0233-number-of-digit-one/) | Hard |
 | [0268-missing-number](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0268-missing-number/) | Easy |
 | [0390-elimination-game](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0390-elimination-game/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
@@ -937,6 +938,7 @@
 | [0124-binary-tree-maximum-path-sum](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0152-maximum-product-subarray](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0198-house-robber](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0198-house-robber/) | Medium |
+| [0233-number-of-digit-one](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0233-number-of-digit-one/) | Hard |
 | [0337-house-robber-iii](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0337-house-robber-iii/) | Medium |
 | [0410-split-array-largest-sum](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0410-split-array-largest-sum/) | Hard |
 | [0435-non-overlapping-intervals](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0435-non-overlapping-intervals/) | Medium |
@@ -1175,6 +1177,7 @@
 | [0044-wildcard-matching](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0044-wildcard-matching/) | Hard |
 | [0206-reverse-linked-list](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0206-reverse-linked-list/) | Easy |
 | [0231-power-of-two](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0231-power-of-two/) | Easy |
+| [0233-number-of-digit-one](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0233-number-of-digit-one/) | Hard |
 | [0234-palindrome-linked-list](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0390-elimination-game](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0390-elimination-game/) | Medium |
 | [0394-decode-string](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0394-decode-string/) | Medium |
