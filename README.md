@@ -329,6 +329,7 @@
 | [0648-replace-words](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0648-replace-words/) | Medium |
 | [0652-find-duplicate-subtrees](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0652-find-duplicate-subtrees/) | Medium |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
+| [0677-map-sum-pairs](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0677-map-sum-pairs/) | Medium |
 | [0697-degree-of-an-array](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0697-degree-of-an-array/) | Easy |
 | [0740-delete-and-earn](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0740-delete-and-earn/) | Medium |
 | [0888-fair-candy-swap](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0888-fair-candy-swap/) | Easy |
@@ -760,6 +761,7 @@
 | [0303-range-sum-query-immutable](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0303-range-sum-query-immutable/) | Easy |
 | [0535-encode-and-decode-tinyurl](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0535-encode-and-decode-tinyurl/) | Medium |
 | [0641-design-circular-deque](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0641-design-circular-deque/) | Medium |
+| [0677-map-sum-pairs](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0677-map-sum-pairs/) | Medium |
 | [0703-kth-largest-element-in-a-stream](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0703-kth-largest-element-in-a-stream/) | Easy |
 | [0707-design-linked-list](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0707-design-linked-list/) | Medium |
 | [0729-my-calendar-i](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0729-my-calendar-i/) | Medium |
@@ -810,6 +812,7 @@
 | [0551-student-attendance-record-i](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0551-student-attendance-record-i/) | Easy |
 | [0648-replace-words](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0648-replace-words/) | Medium |
 | [0649-dota2-senate](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0649-dota2-senate/) | Medium |
+| [0677-map-sum-pairs](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0677-map-sum-pairs/) | Medium |
 | [0678-valid-parenthesis-string](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [0680-valid-palindrome-ii](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0680-valid-palindrome-ii/) | Easy |
 | [0821-shortest-distance-to-a-character](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0821-shortest-distance-to-a-character/) | Easy |
@@ -1089,6 +1092,7 @@
 | [0014-longest-common-prefix](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0014-longest-common-prefix/) | Easy |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0421-maximum-xor-of-two-numbers-in-an-array/) | Medium |
 | [0648-replace-words](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0648-replace-words/) | Medium |
+| [0677-map-sum-pairs](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0677-map-sum-pairs/) | Medium |
 | [1023-camelcase-matching](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1023-camelcase-matching/) | Medium |
 ## Game Theory
 | Problem Name | Difficulty |
