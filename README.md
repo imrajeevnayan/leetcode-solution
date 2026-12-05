@@ -199,6 +199,7 @@
 | [2762-continuous-subarrays](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2762-continuous-subarrays/) | Medium |
 | [2778-sum-of-squares-of-special-elements](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
 | [2798-number-of-employees-who-met-the-target](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2798-number-of-employees-who-met-the-target/) | Easy |
+| [2811-check-if-it-is-possible-to-split-array](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2811-check-if-it-is-possible-to-split-array/) | Medium |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 | [2831-find-the-longest-equal-subarray](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2831-find-the-longest-equal-subarray/) | Medium |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
@@ -1012,6 +1013,7 @@
 | [1872-stone-game-viii](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1872-stone-game-viii/) | Hard |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [2560-house-robber-iv](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2560-house-robber-iv/) | Medium |
+| [2811-check-if-it-is-possible-to-split-array](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2811-check-if-it-is-possible-to-split-array/) | Medium |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
 | [3524-find-x-value-of-array-i](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3524-find-x-value-of-array-i/) | Medium |
@@ -1051,6 +1053,7 @@
 | [2560-house-robber-iv](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2560-house-robber-iv/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [2663-lexicographically-smallest-beautiful-string](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2663-lexicographically-smallest-beautiful-string/) | Hard |
+| [2811-check-if-it-is-possible-to-split-array](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2811-check-if-it-is-possible-to-split-array/) | Medium |
 | [2864-maximum-odd-binary-number](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2864-maximum-odd-binary-number/) | Easy |
 | [3002-maximum-size-of-a-set-after-removals](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3002-maximum-size-of-a-set-after-removals/) | Medium |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3720-lexicographically-smallest-permutation-greater-than-target/) | Medium |
