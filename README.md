@@ -867,6 +867,7 @@
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1967-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2085-count-common-words-with-one-occurrence](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2085-count-common-words-with-one-occurrence/) | Easy |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2116-check-if-a-parentheses-string-can-be-valid](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2116-check-if-a-parentheses-string-can-be-valid/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2129-capitalize-the-title](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2129-capitalize-the-title/) | Easy |
@@ -1017,6 +1018,7 @@
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
 | [1611-minimum-one-bit-operations-to-make-integers-zero](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1611-minimum-one-bit-operations-to-make-integers-zero/) | Hard |
 | [1872-stone-game-viii](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1872-stone-game-viii/) | Hard |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [2560-house-robber-iv](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2560-house-robber-iv/) | Medium |
 | [2811-check-if-it-is-possible-to-split-array](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2811-check-if-it-is-possible-to-split-array/) | Medium |
@@ -1052,6 +1054,7 @@
 | [1673-find-the-most-competitive-subsequence](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1673-find-the-most-competitive-subsequence/) | Medium |
 | [1927-sum-game](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1927-sum-game/) | Medium |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2037-minimum-number-of-moves-to-seat-everyone/) | Easy |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
 | [2116-check-if-a-parentheses-string-can-be-valid](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2116-check-if-a-parentheses-string-can-be-valid/) | Medium |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2160-minimum-sum-of-four-digit-number-after-splitting-digits/) | Easy |
