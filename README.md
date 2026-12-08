@@ -381,6 +381,7 @@
 | [2395-find-subarrays-with-equal-sum](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2395-find-subarrays-with-equal-sum/) | Easy |
 | [2405-optimal-partition-of-string](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2405-optimal-partition-of-string/) | Medium |
 | [2465-number-of-distinct-averages](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2465-number-of-distinct-averages/) | Easy |
+| [2516-take-k-of-each-character-from-left-and-right](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2516-take-k-of-each-character-from-left-and-right/) | Medium |
 | [2531-make-number-of-distinct-characters-equal](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2531-make-number-of-distinct-characters-equal/) | Medium |
 | [2537-count-the-number-of-good-subarrays](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2537-count-the-number-of-good-subarrays/) | Medium |
 | [2540-minimum-common-value](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2540-minimum-common-value/) | Easy |
@@ -731,6 +732,7 @@
 | [2090-k-radius-subarray-averages](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2090-k-radius-subarray-averages/) | Medium |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2379-minimum-recolors-to-get-k-consecutive-black-blocks/) | Easy |
 | [2401-longest-nice-subarray](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2401-longest-nice-subarray/) | Medium |
+| [2516-take-k-of-each-character-from-left-and-right](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2516-take-k-of-each-character-from-left-and-right/) | Medium |
 | [2537-count-the-number-of-good-subarrays](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2537-count-the-number-of-good-subarrays/) | Medium |
 | [2747-count-zero-request-servers](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2747-count-zero-request-servers/) | Medium |
 | [2760-longest-even-odd-subarray-with-threshold](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2760-longest-even-odd-subarray-with-threshold/) | Easy |
@@ -882,6 +884,7 @@
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2379-minimum-recolors-to-get-k-consecutive-black-blocks/) | Easy |
 | [2405-optimal-partition-of-string](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2405-optimal-partition-of-string/) | Medium |
 | [2409-count-days-spent-together](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2409-count-days-spent-together/) | Easy |
+| [2516-take-k-of-each-character-from-left-and-right](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2516-take-k-of-each-character-from-left-and-right/) | Medium |
 | [2531-make-number-of-distinct-characters-equal](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2531-make-number-of-distinct-characters-equal/) | Medium |
 | [2559-count-vowel-strings-in-ranges](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2559-count-vowel-strings-in-ranges/) | Medium |
 | [2663-lexicographically-smallest-beautiful-string](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2663-lexicographically-smallest-beautiful-string/) | Hard |
