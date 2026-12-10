@@ -180,6 +180,7 @@
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [2270-number-of-ways-to-split-array](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2270-number-of-ways-to-split-array/) | Medium |
 | [2293-min-max-game](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2293-min-max-game/) | Easy |
+| [2295-replace-elements-in-an-array](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2300-successful-pairs-of-spells-and-potions/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2317-maximum-xor-after-operations](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2317-maximum-xor-after-operations/) | Medium |
@@ -376,6 +377,7 @@
 | [2085-count-common-words-with-one-occurrence](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2085-count-common-words-with-one-occurrence/) | Easy |
 | [2094-finding-3-digit-even-numbers](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2094-finding-3-digit-even-numbers/) | Easy |
 | [2186-minimum-number-of-steps-to-make-two-strings-anagram-ii](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2186-minimum-number-of-steps-to-make-two-strings-anagram-ii/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2325-decode-the-message](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2325-decode-the-message/) | Easy |
 | [2341-maximum-number-of-pairs-in-array](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2341-maximum-number-of-pairs-in-array/) | Easy |
@@ -1164,6 +1166,7 @@
 | [2221-find-triangular-sum-of-an-array](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2221-find-triangular-sum-of-an-array/) | Medium |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2293-min-max-game](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2293-min-max-game/) | Easy |
+| [2295-replace-elements-in-an-array](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2482-difference-between-ones-and-zeros-in-row-and-column](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2482-difference-between-ones-and-zeros-in-row-and-column/) | Medium |
 | [2810-faulty-keyboard](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2810-faulty-keyboard/) | Easy |
 | [2974-minimum-number-game](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2974-minimum-number-game/) | Easy |
