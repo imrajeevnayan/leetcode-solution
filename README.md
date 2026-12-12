@@ -209,6 +209,7 @@
 | [2811-check-if-it-is-possible-to-split-array](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2811-check-if-it-is-possible-to-split-array/) | Medium |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 | [2831-find-the-longest-equal-subarray](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2831-find-the-longest-equal-subarray/) | Medium |
+| [2908-minimum-sum-of-mountain-triplets-i](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2908-minimum-sum-of-mountain-triplets-i/) | Easy |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2948-make-lexicographically-smallest-array-by-swapping-elements/) | Medium |
 | [2956-find-common-elements-between-two-arrays](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2956-find-common-elements-between-two-arrays/) | Easy |
