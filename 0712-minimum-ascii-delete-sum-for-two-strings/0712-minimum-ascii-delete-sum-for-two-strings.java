@@ -1,35 +1,27 @@
 class Solution {
     public int minimumDeleteSum(String s1, String s2) {
-        Integer[][] dp = new Integer[s1.length()][s2.length()];
-        return solve(0, 0, s1, s2, dp);
-    }
+        int m = s1.length();
+        int n = s2.length();
 
-    private int solve(int i, int j, String s1, String s2, Integer[][] dp) {
-        if (i == s1.length()) {
-            int sum = 0;
-            while (j < s2.length()) {
-                sum += s2.charAt(j++);
-            }
-            return sum;
-        }
+        int sum1 = 0, sum2 = 0;
 
-        if (j == s2.length()) {
-            int sum = 0;
-            while (i < s1.length()) {
-                sum += s1.charAt(i++);
-            }
-            return sum;
-        }
+        for (char ch : s1.toCharArray()) sum1 += ch;
 
-        if (dp[i][j] != null)  return dp[i][j];
+        for (char ch : s2.toCharArray())  sum2 += ch;
         
-        if (s1.charAt(i) == s2.charAt(j)) {
-            return dp[i][j] = solve(i + 1, j + 1, s1, s2, dp);
+
+        int[][] dp = new int[m + 1][n + 1];
+
+        for (int i = 1; i <= m; i++) {
+            for (int j = 1; j <= n; j++) {
+
+                if (s1.charAt(i - 1) == s2.charAt(j - 1)) {
+                    dp[i][j] = dp[i - 1][j - 1] + s1.charAt(i - 1);
+                } else {
+                    dp[i][j] = Math.max(dp[i - 1][j], dp[i][j - 1]);
+                }
+            }
         }
-
-        int deleteS1 = s1.charAt(i) + solve(i + 1, j, s1, s2, dp);
-        int deleteS2 = s2.charAt(j) + solve(i, j + 1, s1, s2, dp);
-
-        return dp[i][j] = Math.min(deleteS1, deleteS2);
+        return sum1 + sum2 - 2 * dp[m][n];
     }
 }
