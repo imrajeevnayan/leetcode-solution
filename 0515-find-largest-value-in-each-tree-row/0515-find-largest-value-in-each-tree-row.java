@@ -1,27 +1,27 @@
 class Solution {
     public List<Integer> largestValues(TreeNode root) {
-        List<Integer> result = new ArrayList<>();
-
-        if (root == null) return result;
+        List<Integer> ans = new ArrayList<>();
+        if (root == null) return ans;
         
-        Queue<TreeNode> queue = new LinkedList<>();
-        queue.offer(root);
+        Queue<TreeNode> q = new LinkedList<>();
+        q.offer(root);
 
-        while (!queue.isEmpty()) {
-            int size = queue.size();
-            int max = Integer.MIN_VALUE;
+        while (!q.isEmpty()) {
+            int size = q.size();
 
+            int maxVal = Integer.MIN_VALUE;
+
+            // Current level traverse karo
             for (int i = 0; i < size; i++) {
-                TreeNode node = queue.poll();
+                TreeNode node = q.poll();
+                maxVal = Math.max(maxVal, node.val);
 
-                max = Math.max(max, node.val);
-
-                if (node.left != null)  queue.offer(node.left);
+                if (node.left != null) q.offer(node.left);
+                if (node.right != null) q.offer(node.right);
                 
-                if (node.right != null) queue.offer(node.right);
             }
-            result.add(max);
+            ans.add(maxVal);
         }
-        return result;
+        return ans;
     }
 }
