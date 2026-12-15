@@ -1,18 +1,33 @@
 class ParkingSystem {
-    private int[] slots; // index 1=big, 2=medium, 3=small (0 waste, koi baat nahi!)
-    
+
+    private int big;
+    private int medium;
+    private int small;
+
     public ParkingSystem(int big, int medium, int small) {
-        slots = new int[4];  // size 4: index 0,1,2,3
-        slots[1] = big;
-        slots[2] = medium;
-        slots[3] = small;
+        this.big = big;
+        this.medium = medium;
+        this.small = small;
     }
-    
+
     public boolean addCar(int carType) {
-        if (slots[carType] > 0) {   // carType = DIRECT INDEX!
-            slots[carType]--;
-            return true;
+        if (carType == 1) {
+            if (big > 0) {
+                big--;
+                return true;
+            }
+        } else if (carType == 2) {
+            if (medium > 0) {
+                medium--;
+                return true;
+            }
+        } else {
+            if (small > 0) {
+                small--;
+                return true;
+            }
         }
+
         return false;
     }
 }
