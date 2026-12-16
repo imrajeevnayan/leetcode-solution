@@ -454,6 +454,7 @@
 | [1202-smallest-string-with-swaps](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1337-the-k-weakest-rows-in-a-matrix/) | Easy |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
+| [1433-check-if-a-string-can-break-another-string](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1433-check-if-a-string-can-break-another-string/) | Medium |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1561-maximum-number-of-coins-you-can-get/) | Medium |
 | [1608-special-array-with-x-elements-greater-than-or-equal-x](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1608-special-array-with-x-elements-greater-than-or-equal-x/) | Easy |
 | [1637-widest-vertical-area-between-two-points-containing-no-points](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1637-widest-vertical-area-between-two-points-containing-no-points/) | Easy |
@@ -879,6 +880,7 @@
 | [1360-number-of-days-between-two-dates](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1360-number-of-days-between-two-dates/) | Easy |
 | [1374-generate-a-string-with-characters-that-have-odd-counts](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1374-generate-a-string-with-characters-that-have-odd-counts/) | Easy |
 | [1405-longest-happy-string](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1405-longest-happy-string/) | Medium |
+| [1433-check-if-a-string-can-break-another-string](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1433-check-if-a-string-can-break-another-string/) | Medium |
 | [1446-consecutive-characters](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1446-consecutive-characters/) | Easy |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) | Medium |
 | [1528-shuffle-string](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1528-shuffle-string/) | Easy |
@@ -1086,6 +1088,7 @@
 | [1323-maximum-69-number](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1323-maximum-69-number/) | Easy |
 | [1386-cinema-seat-allocation](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1386-cinema-seat-allocation/) | Medium |
 | [1405-longest-happy-string](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1405-longest-happy-string/) | Medium |
+| [1433-check-if-a-string-can-break-another-string](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1433-check-if-a-string-can-break-another-string/) | Medium |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1561-maximum-number-of-coins-you-can-get/) | Medium |
 | [1673-find-the-most-competitive-subsequence](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1673-find-the-most-competitive-subsequence/) | Medium |
