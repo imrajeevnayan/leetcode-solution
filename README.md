@@ -229,6 +229,7 @@
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3194-minimum-average-of-smallest-and-largest-elements/) | Easy |
 | [3331-find-subtree-sizes-after-changes](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
 | [3354-make-array-elements-equal-to-zero](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3354-make-array-elements-equal-to-zero/) | Easy |
+| [3362-zero-array-transformation-iii](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3362-zero-array-transformation-iii/) | Medium |
 | [3364-minimum-positive-sum-subarray](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
 | [3411-maximum-subarray-with-equal-products](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
@@ -310,6 +311,7 @@
 | [2270-number-of-ways-to-split-array](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2270-number-of-ways-to-split-array/) | Medium |
 | [2559-count-vowel-strings-in-ranges](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2559-count-vowel-strings-in-ranges/) | Medium |
 | [3354-make-array-elements-equal-to-zero](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3354-make-array-elements-equal-to-zero/) | Easy |
+| [3362-zero-array-transformation-iii](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3362-zero-array-transformation-iii/) | Medium |
 | [3364-minimum-positive-sum-subarray](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3432-count-partitions-with-even-sum-difference/) | Easy |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3737-count-subarrays-with-majority-element-i/) | Medium |
@@ -476,6 +478,7 @@
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) | Easy |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3194-minimum-average-of-smallest-and-largest-elements/) | Easy |
+| [3362-zero-array-transformation-iii](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3362-zero-array-transformation-iii/) | Medium |
 | [3467-transform-array-by-parity](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3467-transform-array-by-parity/) | Easy |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
@@ -1113,6 +1116,7 @@
 | [2811-check-if-it-is-possible-to-split-array](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2811-check-if-it-is-possible-to-split-array/) | Medium |
 | [2864-maximum-odd-binary-number](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2864-maximum-odd-binary-number/) | Easy |
 | [3002-maximum-size-of-a-set-after-removals](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3002-maximum-size-of-a-set-after-removals/) | Medium |
+| [3362-zero-array-transformation-iii](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3362-zero-array-transformation-iii/) | Medium |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3720-lexicographically-smallest-permutation-greater-than-target/) | Medium |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3723-maximize-sum-of-squares-of-digits/) | Medium |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
@@ -1266,6 +1270,7 @@
 | [2540-minimum-common-value](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2540-minimum-common-value/) | Easy |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3194-minimum-average-of-smallest-and-largest-elements/) | Easy |
+| [3362-zero-array-transformation-iii](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3362-zero-array-transformation-iii/) | Medium |
 | [3775-reverse-words-with-same-vowel-count](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3775-reverse-words-with-same-vowel-count/) | Medium |
 | [3794-reverse-string-prefix](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3794-reverse-string-prefix/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
@@ -1372,6 +1377,7 @@
 | [2333-minimum-sum-of-squared-difference](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2762-continuous-subarrays](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2762-continuous-subarrays/) | Medium |
 | [2974-minimum-number-game](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2974-minimum-number-game/) | Easy |
+| [3362-zero-array-transformation-iii](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3362-zero-array-transformation-iii/) | Medium |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
