@@ -225,6 +225,7 @@
 | [3002-maximum-size-of-a-set-after-removals](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3002-maximum-size-of-a-set-after-removals/) | Medium |
 | [3005-count-elements-with-maximum-frequency](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3005-count-elements-with-maximum-frequency/) | Easy |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
+| [3042-count-prefix-and-suffix-pairs-i](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3042-count-prefix-and-suffix-pairs-i/) | Easy |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3069-distribute-elements-into-two-arrays-i/) | Easy |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/) | Easy |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3116-kth-smallest-amount-with-single-denomination-combination/) | Hard |
@@ -938,6 +939,7 @@
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2904-shortest-and-lexicographically-smallest-beautiful-string/) | Medium |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
 | [2981-find-longest-special-substring-that-occurs-thrice-i](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2981-find-longest-special-substring-that-occurs-thrice-i/) | Medium |
+| [3042-count-prefix-and-suffix-pairs-i](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3042-count-prefix-and-suffix-pairs-i/) | Easy |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3090-maximum-length-substring-with-two-occurrences/) | Easy |
 | [3110-score-of-a-string](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3110-score-of-a-string/) | Easy |
 | [3330-find-the-original-typed-string-i](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3330-find-the-original-typed-string-i/) | Easy |
@@ -1181,6 +1183,7 @@
 | [0648-replace-words](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0648-replace-words/) | Medium |
 | [0677-map-sum-pairs](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0677-map-sum-pairs/) | Medium |
 | [1023-camelcase-matching](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1023-camelcase-matching/) | Medium |
+| [3042-count-prefix-and-suffix-pairs-i](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3042-count-prefix-and-suffix-pairs-i/) | Easy |
 ## Game Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1599,6 +1602,7 @@
 | [0535-encode-and-decode-tinyurl](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0535-encode-and-decode-tinyurl/) | Medium |
 | [0705-design-hashset](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0705-design-hashset/) | Easy |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0718-maximum-length-of-repeated-subarray/) | Medium |
+| [3042-count-prefix-and-suffix-pairs-i](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3042-count-prefix-and-suffix-pairs-i/) | Easy |
 | [3934-smallest-unique-subarray](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3934-smallest-unique-subarray/) | Hard |
 ## Ternary Search
 | Problem Name | Difficulty |
@@ -1670,6 +1674,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0718-maximum-length-of-repeated-subarray/) | Medium |
+| [3042-count-prefix-and-suffix-pairs-i](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3042-count-prefix-and-suffix-pairs-i/) | Easy |
 | [3934-smallest-unique-subarray](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3934-smallest-unique-subarray/) | Hard |
 ## Primality Test
 | Problem Name | Difficulty |
@@ -1728,6 +1733,7 @@
 | [1023-camelcase-matching](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1023-camelcase-matching/) | Medium |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence/) | Easy |
 | [2301-match-substring-after-replacement](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2301-match-substring-after-replacement/) | Hard |
+| [3042-count-prefix-and-suffix-pairs-i](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3042-count-prefix-and-suffix-pairs-i/) | Easy |
 | [3407-substring-matching-pattern](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3407-substring-matching-pattern/) | Easy |
 ## Boyer–Moore Majority Vote Algorithm
 | Problem Name | Difficulty |
