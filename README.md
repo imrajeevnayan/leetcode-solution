@@ -164,6 +164,7 @@
 | [1882-process-tasks-using-servers](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1882-process-tasks-using-servers/) | Medium |
 | [1920-build-array-from-permutation](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1920-build-array-from-permutation/) | Easy |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1944-number-of-visible-people-in-a-queue/) | Hard |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1967-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
 | [1991-find-the-middle-index-in-array](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1991-find-the-middle-index-in-array/) | Easy |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2006-count-number-of-pairs-with-absolute-difference-k/) | Easy |
@@ -905,6 +906,7 @@
 | [1844-replace-all-digits-with-characters](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1915-number-of-wonderful-substrings](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1915-number-of-wonderful-substrings/) | Medium |
 | [1927-sum-game](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1927-sum-game/) | Medium |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1967-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2085-count-common-words-with-one-occurrence](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2085-count-common-words-with-one-occurrence/) | Easy |
@@ -1270,6 +1272,7 @@
 | [1754-largest-merge-of-two-strings](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1754-largest-merge-of-two-strings/) | Medium |
 | [1768-merge-strings-alternately](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1768-merge-strings-alternately/) | Easy |
 | [1813-sentence-similarity-iii](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1813-sentence-similarity-iii/) | Medium |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2300-successful-pairs-of-spells-and-potions/) | Medium |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2410-maximum-matching-of-players-with-trainers/) | Medium |
