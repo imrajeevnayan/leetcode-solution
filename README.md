@@ -361,6 +361,7 @@
 | [0697-degree-of-an-array](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0697-degree-of-an-array/) | Easy |
 | [0705-design-hashset](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0705-design-hashset/) | Easy |
 | [0740-delete-and-earn](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0740-delete-and-earn/) | Medium |
+| [0791-custom-sort-string](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0791-custom-sort-string/) | Medium |
 | [0833-find-and-replace-in-string](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0833-find-and-replace-in-string/) | Medium |
 | [0888-fair-candy-swap](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0888-fair-candy-swap/) | Easy |
 | [0904-fruit-into-baskets](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0904-fruit-into-baskets/) | Medium |
@@ -452,6 +453,7 @@
 | [0524-longest-word-in-dictionary-through-deleting](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0524-longest-word-in-dictionary-through-deleting/) | Medium |
 | [0532-k-diff-pairs-in-an-array](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0532-k-diff-pairs-in-an-array/) | Medium |
 | [0786-k-th-smallest-prime-fraction](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0786-k-th-smallest-prime-fraction/) | Medium |
+| [0791-custom-sort-string](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0791-custom-sort-string/) | Medium |
 | [0833-find-and-replace-in-string](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0833-find-and-replace-in-string/) | Medium |
 | [0888-fair-candy-swap](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0888-fair-candy-swap/) | Easy |
 | [0923-3sum-with-multiplicity](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0923-3sum-with-multiplicity/) | Medium |
@@ -866,6 +868,7 @@
 | [0678-valid-parenthesis-string](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [0680-valid-palindrome-ii](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0680-valid-palindrome-ii/) | Easy |
 | [0712-minimum-ascii-delete-sum-for-two-strings](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0712-minimum-ascii-delete-sum-for-two-strings/) | Medium |
+| [0791-custom-sort-string](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0791-custom-sort-string/) | Medium |
 | [0821-shortest-distance-to-a-character](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0821-shortest-distance-to-a-character/) | Easy |
 | [0833-find-and-replace-in-string](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0833-find-and-replace-in-string/) | Medium |
 | [0856-score-of-parentheses](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0856-score-of-parentheses/) | Medium |
