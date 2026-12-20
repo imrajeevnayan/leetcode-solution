@@ -177,6 +177,7 @@
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
 | [2094-finding-3-digit-even-numbers](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2094-finding-3-digit-even-numbers/) | Easy |
 | [2097-valid-arrangement-of-pairs](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+| [2104-sum-of-subarray-ranges](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2176-count-equal-and-divisible-pairs-in-an-array](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2176-count-equal-and-divisible-pairs-in-an-array/) | Easy |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2213-longest-substring-of-one-repeating-character/) | Hard |
 | [2221-find-triangular-sum-of-an-array](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2221-find-triangular-sum-of-an-array/) | Medium |
@@ -548,6 +549,7 @@
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [1673-find-the-most-competitive-subsequence](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1673-find-the-most-competitive-subsequence/) | Medium |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1944-number-of-visible-people-in-a-queue/) | Hard |
+| [2104-sum-of-subarray-ranges](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2116-check-if-a-parentheses-string-can-be-valid](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2116-check-if-a-parentheses-string-can-be-valid/) | Medium |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
 | [2645-minimum-additions-to-make-valid-string](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2645-minimum-additions-to-make-valid-string/) | Medium |
@@ -618,6 +620,7 @@
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1475-final-prices-with-a-special-discount-in-a-shop/) | Easy |
 | [1673-find-the-most-competitive-subsequence](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1673-find-the-most-competitive-subsequence/) | Medium |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1944-number-of-visible-people-in-a-queue/) | Hard |
+| [2104-sum-of-subarray-ranges](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
 ## Binary Tree
 | Problem Name | Difficulty |
