@@ -83,6 +83,7 @@
 | [0643-maximum-average-subarray-i](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [0648-replace-words](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0648-replace-words/) | Medium |
 | [0654-maximum-binary-tree](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0654-maximum-binary-tree/) | Medium |
+| [0665-non-decreasing-array](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0665-non-decreasing-array/) | Medium |
 | [0697-degree-of-an-array](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0697-degree-of-an-array/) | Easy |
 | [0704-binary-search](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0704-binary-search/) | Easy |
 | [0705-design-hashset](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0705-design-hashset/) | Easy |
