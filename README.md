@@ -810,6 +810,7 @@
 | [0570-managers-with-at-least-5-direct-reports](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0570-managers-with-at-least-5-direct-reports/) | Medium |
 | [1050-actors-and-directors-who-cooperated-at-least-three-times](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1050-actors-and-directors-who-cooperated-at-least-three-times/) | Easy |
 | [1517-find-users-with-valid-e-mails](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1517-find-users-with-valid-e-mails/) | Easy |
+| [1587-bank-account-summary-ii](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1587-bank-account-summary-ii/) | Easy |
 | [1729-find-followers-count](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1729-find-followers-count/) | Easy |
 | [1795-rearrange-products-table](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1795-rearrange-products-table/) | Easy |
 | [1873-calculate-special-bonus](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1873-calculate-special-bonus/) | Easy |
