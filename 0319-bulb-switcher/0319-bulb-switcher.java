@@ -1,12 +1,19 @@
 class Solution {
     public int bulbSwitch(int n) {
-        int count = 0;
-        int i = 1;
+        int low = 0, high = n;
+        int ans = 0;
 
-        while ((long) i * i <= n) {
-            count++;
-            i++;
+        while (low <= high) {
+            int mid = low + (high - low) / 2;
+
+            if ((long) mid * mid <= n) {
+                ans = mid;
+                low = mid + 1;
+            } else {
+                high = mid - 1;
+            }
         }
-        return count;
+
+        return ans;
     }
 }
