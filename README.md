@@ -1011,6 +1011,7 @@
 | [0231-power-of-two](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0231-power-of-two/) | Easy |
 | [0233-number-of-digit-one](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0233-number-of-digit-one/) | Hard |
 | [0268-missing-number](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0268-missing-number/) | Easy |
+| [0319-bulb-switcher](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0319-bulb-switcher/) | Medium |
 | [0357-count-numbers-with-unique-digits](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0357-count-numbers-with-unique-digits/) | Medium |
 | [0390-elimination-game](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0390-elimination-game/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
@@ -1845,6 +1846,10 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
 | 2 | [Union of Two Sets](https://www.geeksforgeeks.org/problems/union-of-two-arrays3538--171343/1?page=2&category=Hash) | GeeksForGeeks | Easy | 12 Aug 2026 | 05:03 pm |
 | 3 | [Prime Frequencies in Array](https://www.geeksforgeeks.org/problems/numbers-with-prime-frequencies-greater-than-or-equal-to-k5823/1?page=3&category=Hash) | GeeksForGeeks | Easy | 12 Aug 2026 | 05:06 pm |
