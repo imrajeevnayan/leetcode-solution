@@ -267,6 +267,7 @@
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3942-minimum-operations-to-sort-a-permutation/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
+| [3962-maximum-subarray-sum-after-at-most-k-swaps](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3962-maximum-subarray-sum-after-at-most-k-swaps/) | Hard |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -445,6 +446,7 @@
 | [3842-toggle-light-bulbs](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3934-smallest-unique-subarray](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3934-smallest-unique-subarray/) | Hard |
 | [3945-digit-frequency-score](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3945-digit-frequency-score/) | Easy |
+| [3962-maximum-subarray-sum-after-at-most-k-swaps](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3962-maximum-subarray-sum-after-at-most-k-swaps/) | Hard |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -508,6 +510,7 @@
 | [3727-maximum-alternating-sum-of-squares](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
+| [3962-maximum-subarray-sum-after-at-most-k-swaps](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3962-maximum-subarray-sum-after-at-most-k-swaps/) | Hard |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1006,6 +1009,7 @@
 | [2762-continuous-subarrays](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2762-continuous-subarrays/) | Medium |
 | [3477-fruits-into-baskets-ii](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3477-fruits-into-baskets-ii/) | Easy |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
+| [3962-maximum-subarray-sum-after-at-most-k-swaps](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3962-maximum-subarray-sum-after-at-most-k-swaps/) | Hard |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1179,6 +1183,7 @@
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3789-minimum-cost-to-acquire-required-items/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
+| [3962-maximum-subarray-sum-after-at-most-k-swaps](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3962-maximum-subarray-sum-after-at-most-k-swaps/) | Hard |
 ## Merge Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1445,6 +1450,7 @@
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
+| [3962-maximum-subarray-sum-after-at-most-k-swaps](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3962-maximum-subarray-sum-after-at-most-k-swaps/) | Hard |
 ## Combinatorics
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1791,6 +1797,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
+| [3962-maximum-subarray-sum-after-at-most-k-swaps](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3962-maximum-subarray-sum-after-at-most-k-swaps/) | Hard |
 ## Fermat's Little Theorem
 | Problem Name | Difficulty |
 | ------- | ------- |
