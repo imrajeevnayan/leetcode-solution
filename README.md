@@ -415,6 +415,7 @@
 | [2364-count-number-of-bad-pairs](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2364-count-number-of-bad-pairs/) | Medium |
 | [2395-find-subarrays-with-equal-sum](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2395-find-subarrays-with-equal-sum/) | Easy |
 | [2405-optimal-partition-of-string](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2405-optimal-partition-of-string/) | Medium |
+| [2423-remove-letter-to-equalize-frequency](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2423-remove-letter-to-equalize-frequency/) | Easy |
 | [2465-number-of-distinct-averages](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2465-number-of-distinct-averages/) | Easy |
 | [2516-take-k-of-each-character-from-left-and-right](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2516-take-k-of-each-character-from-left-and-right/) | Medium |
 | [2531-make-number-of-distinct-characters-equal](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2531-make-number-of-distinct-characters-equal/) | Medium |
@@ -963,6 +964,7 @@
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2379-minimum-recolors-to-get-k-consecutive-black-blocks/) | Easy |
 | [2405-optimal-partition-of-string](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2405-optimal-partition-of-string/) | Medium |
 | [2409-count-days-spent-together](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2409-count-days-spent-together/) | Easy |
+| [2423-remove-letter-to-equalize-frequency](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2423-remove-letter-to-equalize-frequency/) | Easy |
 | [2516-take-k-of-each-character-from-left-and-right](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2516-take-k-of-each-character-from-left-and-right/) | Medium |
 | [2531-make-number-of-distinct-characters-equal](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2531-make-number-of-distinct-characters-equal/) | Medium |
 | [2559-count-vowel-strings-in-ranges](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2559-count-vowel-strings-in-ranges/) | Medium |
@@ -1211,6 +1213,7 @@
 | [2186-minimum-number-of-steps-to-make-two-strings-anagram-ii](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2186-minimum-number-of-steps-to-make-two-strings-anagram-ii/) | Medium |
 | [2341-maximum-number-of-pairs-in-array](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2341-maximum-number-of-pairs-in-array/) | Easy |
 | [2364-count-number-of-bad-pairs](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2364-count-number-of-bad-pairs/) | Medium |
+| [2423-remove-letter-to-equalize-frequency](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2423-remove-letter-to-equalize-frequency/) | Easy |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2529-maximum-count-of-positive-integer-and-negative-integer/) | Easy |
 | [2531-make-number-of-distinct-characters-equal](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2531-make-number-of-distinct-characters-equal/) | Medium |
 | [2981-find-longest-special-substring-that-occurs-thrice-i](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2981-find-longest-special-substring-that-occurs-thrice-i/) | Medium |
