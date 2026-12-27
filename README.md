@@ -102,6 +102,7 @@
 | [0852-peak-index-in-a-mountain-array](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0852-peak-index-in-a-mountain-array/) | Medium |
 | [0867-transpose-matrix](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0867-transpose-matrix/) | Easy |
 | [0888-fair-candy-swap](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0888-fair-candy-swap/) | Easy |
+| [0890-find-and-replace-pattern](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0890-find-and-replace-pattern/) | Medium |
 | [0904-fruit-into-baskets](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0904-fruit-into-baskets/) | Medium |
 | [0909-snakes-and-ladders](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0909-snakes-and-ladders/) | Medium |
 | [0918-maximum-sum-circular-subarray](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0918-maximum-sum-circular-subarray/) | Medium |
@@ -375,6 +376,7 @@
 | [0791-custom-sort-string](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0791-custom-sort-string/) | Medium |
 | [0833-find-and-replace-in-string](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0833-find-and-replace-in-string/) | Medium |
 | [0888-fair-candy-swap](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0888-fair-candy-swap/) | Easy |
+| [0890-find-and-replace-pattern](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0890-find-and-replace-pattern/) | Medium |
 | [0904-fruit-into-baskets](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0904-fruit-into-baskets/) | Medium |
 | [0923-3sum-with-multiplicity](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0923-3sum-with-multiplicity/) | Medium |
 | [0929-unique-email-addresses](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0929-unique-email-addresses/) | Easy |
@@ -905,6 +907,7 @@
 | [0821-shortest-distance-to-a-character](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0821-shortest-distance-to-a-character/) | Easy |
 | [0833-find-and-replace-in-string](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0833-find-and-replace-in-string/) | Medium |
 | [0856-score-of-parentheses](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0856-score-of-parentheses/) | Medium |
+| [0890-find-and-replace-pattern](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0890-find-and-replace-pattern/) | Medium |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [0929-unique-email-addresses](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0929-unique-email-addresses/) | Easy |
 | [0966-vowel-spellchecker](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0966-vowel-spellchecker/) | Medium |
