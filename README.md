@@ -991,6 +991,7 @@
 | [3775-reverse-words-with-same-vowel-count](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3775-reverse-words-with-same-vowel-count/) | Medium |
 | [3794-reverse-string-prefix](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3794-reverse-string-prefix/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3894-traffic-signal-color](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3894-traffic-signal-color/) | Easy |
 | [3983-subsequence-after-one-replacement](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Segment Tree
 | Problem Name | Difficulty |
@@ -1077,6 +1078,7 @@
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3723-maximize-sum-of-squares-of-digits/) | Medium |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3789-minimum-cost-to-acquire-required-items/) | Medium |
+| [3894-traffic-signal-color](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3894-traffic-signal-color/) | Easy |
 | [3945-digit-frequency-score](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3945-digit-frequency-score/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
@@ -1287,6 +1289,7 @@
 | [3561-resulting-string-after-adjacent-removals](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3775-reverse-words-with-same-vowel-count](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3775-reverse-words-with-same-vowel-count/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3842-toggle-light-bulbs/) | Easy |
+| [3894-traffic-signal-color](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3894-traffic-signal-color/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
