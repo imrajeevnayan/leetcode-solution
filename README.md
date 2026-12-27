@@ -930,6 +930,7 @@
 | [1405-longest-happy-string](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1405-longest-happy-string/) | Medium |
 | [1433-check-if-a-string-can-break-another-string](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1433-check-if-a-string-can-break-another-string/) | Medium |
 | [1446-consecutive-characters](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1446-consecutive-characters/) | Easy |
+| [1447-simplified-fractions](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1447-simplified-fractions/) | Medium |
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence/) | Easy |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) | Medium |
 | [1528-shuffle-string](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1528-shuffle-string/) | Easy |
@@ -1045,6 +1046,7 @@
 | [1323-maximum-69-number](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1323-maximum-69-number/) | Easy |
 | [1352-product-of-the-last-k-numbers](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1360-number-of-days-between-two-dates](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1360-number-of-days-between-two-dates/) | Easy |
+| [1447-simplified-fractions](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1447-simplified-fractions/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1561-maximum-number-of-coins-you-can-get/) | Medium |
 | [1563-stone-game-v](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1563-stone-game-v/) | Hard |
@@ -1473,6 +1475,7 @@
 | ------- | ------- |
 | [0204-count-primes](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0204-count-primes/) | Medium |
 | [1201-ugly-number-iii](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1201-ugly-number-iii/) | Medium |
+| [1447-simplified-fractions](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1447-simplified-fractions/) | Medium |
 | [2221-find-triangular-sum-of-an-array](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2221-find-triangular-sum-of-an-array/) | Medium |
 | [2614-prime-in-diagonal](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2614-prime-in-diagonal/) | Easy |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3116-kth-smallest-amount-with-single-denomination-combination/) | Hard |
@@ -1836,10 +1839,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1201-ugly-number-iii](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1201-ugly-number-iii/) | Medium |
+| [1447-simplified-fractions](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1447-simplified-fractions/) | Medium |
 ## Greatest Common Divisor
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1201-ugly-number-iii](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1201-ugly-number-iii/) | Medium |
+| [1447-simplified-fractions](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1447-simplified-fractions/) | Medium |
 ## Inclusion-Exclusion Principle
 | Problem Name | Difficulty |
 | ------- | ------- |
