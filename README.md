@@ -269,6 +269,7 @@
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 | [3962-maximum-subarray-sum-after-at-most-k-swaps](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3962-maximum-subarray-sum-after-at-most-k-swaps/) | Hard |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -331,6 +332,7 @@
 | [3432-count-partitions-with-even-sum-difference](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3432-count-partitions-with-even-sum-difference/) | Easy |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3737-count-subarrays-with-majority-element-i/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
