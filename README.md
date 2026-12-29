@@ -1043,6 +1043,7 @@
 | [0231-power-of-two](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0231-power-of-two/) | Easy |
 | [0233-number-of-digit-one](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0233-number-of-digit-one/) | Hard |
 | [0268-missing-number](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0268-missing-number/) | Easy |
+| [0279-perfect-squares](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0279-perfect-squares/) | Medium |
 | [0319-bulb-switcher](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0319-bulb-switcher/) | Medium |
 | [0357-count-numbers-with-unique-digits](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0357-count-numbers-with-unique-digits/) | Medium |
 | [0390-elimination-game](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0390-elimination-game/) | Medium |
@@ -1113,6 +1114,7 @@
 | [0152-maximum-product-subarray](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0198-house-robber](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0198-house-robber/) | Medium |
 | [0233-number-of-digit-one](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0233-number-of-digit-one/) | Hard |
+| [0279-perfect-squares](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0279-perfect-squares/) | Medium |
 | [0337-house-robber-iii](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0337-house-robber-iii/) | Medium |
 | [0357-count-numbers-with-unique-digits](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0357-count-numbers-with-unique-digits/) | Medium |
 | [0410-split-array-largest-sum](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0410-split-array-largest-sum/) | Hard |
@@ -1605,6 +1607,7 @@
 | [0199-binary-tree-right-side-view](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0200-number-of-islands](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0200-number-of-islands/) | Medium |
 | [0226-invert-binary-tree](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0226-invert-binary-tree/) | Easy |
+| [0279-perfect-squares](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0279-perfect-squares/) | Medium |
 | [0301-remove-invalid-parentheses](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0301-remove-invalid-parentheses/) | Hard |
 | [0404-sum-of-left-leaves](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0404-sum-of-left-leaves/) | Easy |
 | [0429-n-ary-tree-level-order-traversal](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0429-n-ary-tree-level-order-traversal/) | Medium |
@@ -1805,6 +1808,7 @@
 ## Knapsack Problem
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0279-perfect-squares](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0279-perfect-squares/) | Medium |
 | [0474-ones-and-zeroes](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0474-ones-and-zeroes/) | Medium |
 | [0494-target-sum](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0494-target-sum/) | Medium |
 ## 0-1 Knapsack
@@ -1903,6 +1907,10 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0319-bulb-switcher](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0319-bulb-switcher/) | Medium |
+## Complete Knapsack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0279-perfect-squares](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0279-perfect-squares/) | Medium |
 <!---LeetCode Topics End-->
 | 2 | [Union of Two Sets](https://www.geeksforgeeks.org/problems/union-of-two-arrays3538--171343/1?page=2&category=Hash) | GeeksForGeeks | Easy | 12 Aug 2026 | 05:03 pm |
 | 3 | [Prime Frequencies in Array](https://www.geeksforgeeks.org/problems/numbers-with-prime-frequencies-greater-than-or-equal-to-k5823/1?page=3&category=Hash) | GeeksForGeeks | Easy | 12 Aug 2026 | 05:06 pm |
