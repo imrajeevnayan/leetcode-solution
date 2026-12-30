@@ -888,6 +888,7 @@
 | [0043-multiply-strings](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0043-multiply-strings/) | Medium |
 | [0044-wildcard-matching](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0044-wildcard-matching/) | Hard |
 | [0049-group-anagrams](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0049-group-anagrams/) | Medium |
+| [0058-length-of-last-word](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0058-length-of-last-word/) | Easy |
 | [0076-minimum-window-substring](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0076-minimum-window-substring/) | Hard |
 | [0091-decode-ways](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0091-decode-ways/) | Medium |
 | [0125-valid-palindrome](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0125-valid-palindrome/) | Easy |
