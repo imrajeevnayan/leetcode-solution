@@ -57,6 +57,7 @@
 | [0287-find-the-duplicate-number](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0303-range-sum-query-immutable](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0303-range-sum-query-immutable/) | Easy |
 | [0318-maximum-product-of-word-lengths](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0318-maximum-product-of-word-lengths/) | Medium |
+| [0322-coin-change](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0322-coin-change/) | Medium |
 | [0324-wiggle-sort-ii](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0324-wiggle-sort-ii/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0349-intersection-of-two-arrays](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0349-intersection-of-two-arrays/) | Easy |
@@ -1115,6 +1116,7 @@
 | [0198-house-robber](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0198-house-robber/) | Medium |
 | [0233-number-of-digit-one](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0233-number-of-digit-one/) | Hard |
 | [0279-perfect-squares](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0279-perfect-squares/) | Medium |
+| [0322-coin-change](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0322-coin-change/) | Medium |
 | [0337-house-robber-iii](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0337-house-robber-iii/) | Medium |
 | [0357-count-numbers-with-unique-digits](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0357-count-numbers-with-unique-digits/) | Medium |
 | [0410-split-array-largest-sum](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0410-split-array-largest-sum/) | Hard |
@@ -1609,6 +1611,7 @@
 | [0226-invert-binary-tree](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0226-invert-binary-tree/) | Easy |
 | [0279-perfect-squares](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0279-perfect-squares/) | Medium |
 | [0301-remove-invalid-parentheses](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0301-remove-invalid-parentheses/) | Hard |
+| [0322-coin-change](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0322-coin-change/) | Medium |
 | [0404-sum-of-left-leaves](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0404-sum-of-left-leaves/) | Easy |
 | [0429-n-ary-tree-level-order-traversal](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0429-n-ary-tree-level-order-traversal/) | Medium |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
@@ -1809,6 +1812,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0279-perfect-squares](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0279-perfect-squares/) | Medium |
+| [0322-coin-change](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0322-coin-change/) | Medium |
 | [0474-ones-and-zeroes](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0474-ones-and-zeroes/) | Medium |
 | [0494-target-sum](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0494-target-sum/) | Medium |
 ## 0-1 Knapsack
@@ -1911,6 +1915,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0279-perfect-squares](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0279-perfect-squares/) | Medium |
+| [0322-coin-change](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0322-coin-change/) | Medium |
 <!---LeetCode Topics End-->
 | 2 | [Union of Two Sets](https://www.geeksforgeeks.org/problems/union-of-two-arrays3538--171343/1?page=2&category=Hash) | GeeksForGeeks | Easy | 12 Aug 2026 | 05:03 pm |
 | 3 | [Prime Frequencies in Array](https://www.geeksforgeeks.org/problems/numbers-with-prime-frequencies-greater-than-or-equal-to-k5823/1?page=3&category=Hash) | GeeksForGeeks | Easy | 12 Aug 2026 | 05:06 pm |
