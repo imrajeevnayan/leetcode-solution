@@ -1,24 +1,21 @@
 class Solution {
-    public void merge(int[] arr1, int m, int[] arr2, int n) {
-        int i=m-1;
-        int j=n-1;
-        int k=m+n-1;
+    public void merge(int[] nums1, int m, int[] nums2, int n) {
+        int i = m - 1;      // nums1 ka last valid element
+        int j = n - 1;      // nums2 ka last element
+        int k = m + n - 1;  // nums1 ki last position
 
-        while(i >=0 && j>=0){
-            if(arr1[i]>arr2[j]){
-                arr1[k]=arr1[i];
-                i--;
+        // Dono arrays ko peeche se compare karo
+        while (i >= 0 && j >= 0) {
+            if (nums1[i] > nums2[j]) {
+                nums1[k--] = nums1[i--];
+            } else {
+                nums1[k--] = nums2[j--];
             }
-            else{
-                arr1[k]=arr2[j];
-                j--;
-            }
-            k--;
         }
-        while(j>=0){
-            arr1[k]=arr2[j];
-            j--;
-            k--;
+
+        // Agar nums2 ke elements bach gaye toh copy karo
+        while (j >= 0) {
+            nums1[k--] = nums2[j--];
         }
     }
 }
