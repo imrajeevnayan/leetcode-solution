@@ -207,6 +207,7 @@
 | [2537-count-the-number-of-good-subarrays](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2537-count-the-number-of-good-subarrays/) | Medium |
 | [2540-minimum-common-value](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2540-minimum-common-value/) | Easy |
 | [2545-sort-the-students-by-their-kth-score](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2545-sort-the-students-by-their-kth-score/) | Medium |
+| [2547-minimum-cost-to-split-an-array](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2547-minimum-cost-to-split-an-array/) | Hard |
 | [2559-count-vowel-strings-in-ranges](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2559-count-vowel-strings-in-ranges/) | Medium |
 | [2560-house-robber-iv](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2560-house-robber-iv/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
@@ -429,6 +430,7 @@
 | [2531-make-number-of-distinct-characters-equal](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2531-make-number-of-distinct-characters-equal/) | Medium |
 | [2537-count-the-number-of-good-subarrays](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2537-count-the-number-of-good-subarrays/) | Medium |
 | [2540-minimum-common-value](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2540-minimum-common-value/) | Easy |
+| [2547-minimum-cost-to-split-an-array](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2547-minimum-cost-to-split-an-array/) | Hard |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2657-find-the-prefix-common-array-of-two-arrays/) | Medium |
 | [2747-count-zero-request-servers](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2747-count-zero-request-servers/) | Medium |
 | [2831-find-the-longest-equal-subarray](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2831-find-the-longest-equal-subarray/) | Medium |
@@ -1146,6 +1148,7 @@
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2262-total-appeal-of-a-string](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
+| [2547-minimum-cost-to-split-an-array](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2547-minimum-cost-to-split-an-array/) | Hard |
 | [2560-house-robber-iv](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2560-house-robber-iv/) | Medium |
 | [2645-minimum-additions-to-make-valid-string](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2645-minimum-additions-to-make-valid-string/) | Medium |
 | [2811-check-if-it-is-possible-to-split-array](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2811-check-if-it-is-possible-to-split-array/) | Medium |
@@ -1239,6 +1242,7 @@
 | [2423-remove-letter-to-equalize-frequency](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2423-remove-letter-to-equalize-frequency/) | Easy |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2529-maximum-count-of-positive-integer-and-negative-integer/) | Easy |
 | [2531-make-number-of-distinct-characters-equal](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2531-make-number-of-distinct-characters-equal/) | Medium |
+| [2547-minimum-cost-to-split-an-array](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2547-minimum-cost-to-split-an-array/) | Hard |
 | [2981-find-longest-special-substring-that-occurs-thrice-i](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2981-find-longest-special-substring-that-occurs-thrice-i/) | Medium |
 | [3005-count-elements-with-maximum-frequency](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3005-count-elements-with-maximum-frequency/) | Easy |
 | [3128-right-triangles](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3128-right-triangles/) | Medium |
