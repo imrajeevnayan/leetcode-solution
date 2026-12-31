@@ -619,6 +619,7 @@
 | [0429-n-ary-tree-level-order-traversal](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0429-n-ary-tree-level-order-traversal/) | Medium |
 | [0437-path-sum-iii](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0437-path-sum-iii/) | Medium |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
+| [0530-minimum-absolute-difference-in-bst](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
 | [0543-diameter-of-binary-tree](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0559-maximum-depth-of-n-ary-tree/) | Easy |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0589-n-ary-tree-preorder-traversal/) | Easy |
@@ -688,6 +689,7 @@
 | [0404-sum-of-left-leaves](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0404-sum-of-left-leaves/) | Easy |
 | [0437-path-sum-iii](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0437-path-sum-iii/) | Medium |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
+| [0530-minimum-absolute-difference-in-bst](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
 | [0543-diameter-of-binary-tree](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0617-merge-two-binary-trees](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0617-merge-two-binary-trees/) | Easy |
 | [0623-add-one-row-to-tree](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0623-add-one-row-to-tree/) | Medium |
@@ -738,6 +740,7 @@
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium |
 | [0410-split-array-largest-sum](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0410-split-array-largest-sum/) | Hard |
 | [0436-find-right-interval](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0436-find-right-interval/) | Medium |
+| [0530-minimum-absolute-difference-in-bst](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
 | [0532-k-diff-pairs-in-an-array](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0532-k-diff-pairs-in-an-array/) | Medium |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [0668-kth-smallest-number-in-multiplication-table](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0668-kth-smallest-number-in-multiplication-table/) | Hard |
@@ -1571,6 +1574,7 @@
 | [0404-sum-of-left-leaves](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0404-sum-of-left-leaves/) | Easy |
 | [0437-path-sum-iii](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0437-path-sum-iii/) | Medium |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
+| [0530-minimum-absolute-difference-in-bst](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
 | [0543-diameter-of-binary-tree](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0547-number-of-provinces](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0547-number-of-provinces/) | Medium |
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0559-maximum-depth-of-n-ary-tree/) | Easy |
@@ -1624,6 +1628,7 @@
 | [0404-sum-of-left-leaves](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0404-sum-of-left-leaves/) | Easy |
 | [0429-n-ary-tree-level-order-traversal](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0429-n-ary-tree-level-order-traversal/) | Medium |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
+| [0530-minimum-absolute-difference-in-bst](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0530-minimum-absolute-difference-in-bst/) | Easy |
 | [0547-number-of-provinces](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0547-number-of-provinces/) | Medium |
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0559-maximum-depth-of-n-ary-tree/) | Easy |
 | [0617-merge-two-binary-trees](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0617-merge-two-binary-trees/) | Easy |
