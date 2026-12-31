@@ -646,6 +646,7 @@
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1305-all-elements-in-two-binary-search-trees/) | Medium |
 | [1325-delete-leaves-with-a-given-value](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1325-delete-leaves-with-a-given-value/) | Medium |
 | [1339-maximum-product-of-splitted-binary-tree](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1339-maximum-product-of-splitted-binary-tree/) | Medium |
+| [1361-validate-binary-tree-nodes](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1361-validate-binary-tree-nodes/) | Medium |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1372-longest-zigzag-path-in-a-binary-tree/) | Medium |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 | [1483-kth-ancestor-of-a-tree-node](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1483-kth-ancestor-of-a-tree-node/) | Hard |
@@ -715,6 +716,7 @@
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1305-all-elements-in-two-binary-search-trees/) | Medium |
 | [1325-delete-leaves-with-a-given-value](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1325-delete-leaves-with-a-given-value/) | Medium |
 | [1339-maximum-product-of-splitted-binary-tree](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1339-maximum-product-of-splitted-binary-tree/) | Medium |
+| [1361-validate-binary-tree-nodes](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1361-validate-binary-tree-nodes/) | Medium |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1372-longest-zigzag-path-in-a-binary-tree/) | Medium |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
@@ -1295,6 +1297,7 @@
 | [1202-smallest-string-with-swaps](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1267-count-servers-that-communicate/) | Medium |
+| [1361-validate-binary-tree-nodes](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1361-validate-binary-tree-nodes/) | Medium |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
 | [1971-find-if-path-exists-in-graph](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 | [2076-process-restricted-friend-requests](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2076-process-restricted-friend-requests/) | Hard |
@@ -1612,6 +1615,7 @@
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1305-all-elements-in-two-binary-search-trees/) | Medium |
 | [1325-delete-leaves-with-a-given-value](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1325-delete-leaves-with-a-given-value/) | Medium |
 | [1339-maximum-product-of-splitted-binary-tree](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1339-maximum-product-of-splitted-binary-tree/) | Medium |
+| [1361-validate-binary-tree-nodes](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1361-validate-binary-tree-nodes/) | Medium |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1372-longest-zigzag-path-in-a-binary-tree/) | Medium |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 | [1483-kth-ancestor-of-a-tree-node](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1483-kth-ancestor-of-a-tree-node/) | Hard |
@@ -1658,6 +1662,7 @@
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1254-number-of-closed-islands](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1267-count-servers-that-communicate/) | Medium |
+| [1361-validate-binary-tree-nodes](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1361-validate-binary-tree-nodes/) | Medium |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 | [1483-kth-ancestor-of-a-tree-node](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1483-kth-ancestor-of-a-tree-node/) | Hard |
 | [1609-even-odd-tree](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1609-even-odd-tree/) | Medium |
@@ -1767,6 +1772,7 @@
 | [0841-keys-and-rooms](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0841-keys-and-rooms/) | Medium |
 | [0997-find-the-town-judge](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0997-find-the-town-judge/) | Easy |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
+| [1361-validate-binary-tree-nodes](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1361-validate-binary-tree-nodes/) | Medium |
 | [1791-find-center-of-star-graph](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1791-find-center-of-star-graph/) | Easy |
 | [1971-find-if-path-exists-in-graph](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 | [2076-process-restricted-friend-requests](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2076-process-restricted-friend-requests/) | Hard |
