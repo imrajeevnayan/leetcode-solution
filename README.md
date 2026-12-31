@@ -862,6 +862,7 @@
 | [0511-game-play-analysis-i](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0511-game-play-analysis-i/) | Easy |
 | [0570-managers-with-at-least-5-direct-reports](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0570-managers-with-at-least-5-direct-reports/) | Medium |
 | [1050-actors-and-directors-who-cooperated-at-least-three-times](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1050-actors-and-directors-who-cooperated-at-least-three-times/) | Easy |
+| [1084-sales-analysis-iii](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1084-sales-analysis-iii/) | Easy |
 | [1158-market-analysis-i](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1158-market-analysis-i/) | Medium |
 | [1179-reformat-department-table](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1179-reformat-department-table/) | Easy |
 | [1517-find-users-with-valid-e-mails](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1517-find-users-with-valid-e-mails/) | Easy |
