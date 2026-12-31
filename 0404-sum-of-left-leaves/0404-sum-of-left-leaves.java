@@ -4,13 +4,11 @@ class Solution {
 
         int sum = 0;
 
-        if (root.left != null) {
-            if (root.left.left == null && root.left.right == null)
-                sum += root.left.val;
-            else
-                sum += sumOfLeftLeaves(root.left);
+        if (root.left != null && root.left.left == null && root.left.right == null) {
+            sum += root.left.val;
         }
 
+        sum += sumOfLeftLeaves(root.left);
         sum += sumOfLeftLeaves(root.right);
 
         return sum;
