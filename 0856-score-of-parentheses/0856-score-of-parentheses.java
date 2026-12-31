@@ -4,13 +4,17 @@ class Solution {
         int depth = 0;
         
         for (int i = 0; i < s.length(); i++) {
-            if (s.charAt(i) == '(')  depth++;
-             else {
+            if (s.charAt(i) == '(') {
+                // Opening bracket → depth badhao
+                depth++;
+            } else {
+                // Closing bracket → depth kam karo
                 depth--;
-                // Jab "()" pair close ho → 2^depth add karo
-                // Ye tabhi hota hai jab pichla char '(' tha
+                
+                // Agar pichla char '(' tha → matlab "()" pair mila
+                // Is pair ka contribution = 2^depth
                 if (s.charAt(i - 1) == '(') {
-                    score += (1 << depth); // 2^depth
+                    score += (1 << depth);
                 }
             }
         }
