@@ -208,6 +208,7 @@
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2410-maximum-matching-of-players-with-trainers/) | Medium |
 | [2465-number-of-distinct-averages](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2465-number-of-distinct-averages/) | Easy |
 | [2482-difference-between-ones-and-zeros-in-row-and-column](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2482-difference-between-ones-and-zeros-in-row-and-column/) | Medium |
+| [2512-reward-top-k-students](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2512-reward-top-k-students/) | Medium |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2529-maximum-count-of-positive-integer-and-negative-integer/) | Easy |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2535-difference-between-element-sum-and-digit-sum-of-an-array/) | Easy |
 | [2537-count-the-number-of-good-subarrays](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2537-count-the-number-of-good-subarrays/) | Medium |
@@ -437,6 +438,7 @@
 | [2405-optimal-partition-of-string](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2405-optimal-partition-of-string/) | Medium |
 | [2423-remove-letter-to-equalize-frequency](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2423-remove-letter-to-equalize-frequency/) | Easy |
 | [2465-number-of-distinct-averages](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2465-number-of-distinct-averages/) | Easy |
+| [2512-reward-top-k-students](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2512-reward-top-k-students/) | Medium |
 | [2516-take-k-of-each-character-from-left-and-right](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2516-take-k-of-each-character-from-left-and-right/) | Medium |
 | [2531-make-number-of-distinct-characters-equal](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2531-make-number-of-distinct-characters-equal/) | Medium |
 | [2537-count-the-number-of-good-subarrays](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2537-count-the-number-of-good-subarrays/) | Medium |
@@ -520,6 +522,7 @@
 | [2333-minimum-sum-of-squared-difference](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2410-maximum-matching-of-players-with-trainers/) | Medium |
 | [2465-number-of-distinct-averages](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2465-number-of-distinct-averages/) | Easy |
+| [2512-reward-top-k-students](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2512-reward-top-k-students/) | Medium |
 | [2545-sort-the-students-by-their-kth-score](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2545-sort-the-students-by-their-kth-score/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [2659-make-array-empty](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2659-make-array-empty/) | Hard |
@@ -1023,6 +1026,7 @@
 | [2405-optimal-partition-of-string](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2405-optimal-partition-of-string/) | Medium |
 | [2409-count-days-spent-together](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2409-count-days-spent-together/) | Easy |
 | [2423-remove-letter-to-equalize-frequency](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2423-remove-letter-to-equalize-frequency/) | Easy |
+| [2512-reward-top-k-students](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2512-reward-top-k-students/) | Medium |
 | [2516-take-k-of-each-character-from-left-and-right](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2516-take-k-of-each-character-from-left-and-right/) | Medium |
 | [2531-make-number-of-distinct-characters-equal](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2531-make-number-of-distinct-characters-equal/) | Medium |
 | [2559-count-vowel-strings-in-ranges](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2559-count-vowel-strings-in-ranges/) | Medium |
@@ -1530,6 +1534,7 @@
 | [1882-process-tasks-using-servers](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1882-process-tasks-using-servers/) | Medium |
 | [2146-k-highest-ranked-items-within-a-price-range](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2146-k-highest-ranked-items-within-a-price-range/) | Medium |
 | [2333-minimum-sum-of-squared-difference](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
+| [2512-reward-top-k-students](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2512-reward-top-k-students/) | Medium |
 | [2762-continuous-subarrays](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2762-continuous-subarrays/) | Medium |
 | [2974-minimum-number-game](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2974-minimum-number-game/) | Easy |
 | [3362-zero-array-transformation-iii](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3362-zero-array-transformation-iii/) | Medium |
