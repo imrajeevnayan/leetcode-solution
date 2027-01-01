@@ -260,6 +260,7 @@
 | [3524-find-x-value-of-array-i](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3524-find-x-value-of-array-i/) | Medium |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
+| [3649-number-of-perfect-pairs](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3649-number-of-perfect-pairs/) | Medium |
 | [3665-twisted-mirror-path-count](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3665-twisted-mirror-path-count/) | Medium |
 | [3693-climbing-stairs-ii](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3693-climbing-stairs-ii/) | Medium |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3702-longest-subsequence-with-non-zero-bitwise-xor/) | Medium |
@@ -528,6 +529,7 @@
 | [3362-zero-array-transformation-iii](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3362-zero-array-transformation-iii/) | Medium |
 | [3467-transform-array-by-parity](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3467-transform-array-by-parity/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+| [3649-number-of-perfect-pairs](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3649-number-of-perfect-pairs/) | Medium |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
@@ -1132,6 +1134,7 @@
 | [3524-find-x-value-of-array-i](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3524-find-x-value-of-array-i/) | Medium |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3622-check-divisibility-by-digit-sum-and-product/) | Easy |
+| [3649-number-of-perfect-pairs](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3649-number-of-perfect-pairs/) | Medium |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3723-maximize-sum-of-squares-of-digits/) | Medium |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3789-minimum-cost-to-acquire-required-items/) | Medium |
@@ -1411,6 +1414,7 @@
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3194-minimum-average-of-smallest-and-largest-elements/) | Easy |
 | [3362-zero-array-transformation-iii](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3362-zero-array-transformation-iii/) | Medium |
+| [3649-number-of-perfect-pairs](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3649-number-of-perfect-pairs/) | Medium |
 | [3775-reverse-words-with-same-vowel-count](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3775-reverse-words-with-same-vowel-count/) | Medium |
 | [3794-reverse-string-prefix](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3794-reverse-string-prefix/) | Easy |
 | [3801-minimum-cost-to-merge-sorted-lists](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3801-minimum-cost-to-merge-sorted-lists/) | Hard |
