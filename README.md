@@ -217,6 +217,7 @@
 | [2567-minimum-score-by-changing-two-elements](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [2614-prime-in-diagonal](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2614-prime-in-diagonal/) | Easy |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2657-find-the-prefix-common-array-of-two-arrays/) | Medium |
+| [2659-make-array-empty](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2659-make-array-empty/) | Hard |
 | [2747-count-zero-request-servers](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2747-count-zero-request-servers/) | Medium |
 | [2760-longest-even-odd-subarray-with-threshold](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2760-longest-even-odd-subarray-with-threshold/) | Easy |
 | [2762-continuous-subarrays](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2762-continuous-subarrays/) | Medium |
@@ -516,6 +517,7 @@
 | [2465-number-of-distinct-averages](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2465-number-of-distinct-averages/) | Easy |
 | [2545-sort-the-students-by-their-kth-score](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2545-sort-the-students-by-their-kth-score/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
+| [2659-make-array-empty](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2659-make-array-empty/) | Hard |
 | [2747-count-zero-request-servers](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2747-count-zero-request-servers/) | Medium |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2948-make-lexicographically-smallest-array-by-swapping-elements/) | Medium |
@@ -797,6 +799,7 @@
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2529-maximum-count-of-positive-integer-and-negative-integer/) | Easy |
 | [2540-minimum-common-value](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2540-minimum-common-value/) | Easy |
 | [2560-house-robber-iv](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2560-house-robber-iv/) | Medium |
+| [2659-make-array-empty](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2659-make-array-empty/) | Hard |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 | [2831-find-the-longest-equal-subarray](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2831-find-the-longest-equal-subarray/) | Medium |
 | [2981-find-longest-special-substring-that-occurs-thrice-i](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2981-find-longest-special-substring-that-occurs-thrice-i/) | Medium |
@@ -1046,6 +1049,7 @@
 | ------- | ------- |
 | [0729-my-calendar-i](https://github.com/imrajeevnayan/leetcode-solution/tree/main/0729-my-calendar-i/) | Medium |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2213-longest-substring-of-one-repeating-character/) | Hard |
+| [2659-make-array-empty](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2659-make-array-empty/) | Hard |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
 | [3477-fruits-into-baskets-ii](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3477-fruits-into-baskets-ii/) | Easy |
@@ -1057,6 +1061,7 @@
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit/) | Medium |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/imrajeevnayan/leetcode-solution/tree/main/1606-find-servers-that-handled-most-number-of-requests/) | Hard |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2213-longest-substring-of-one-repeating-character/) | Hard |
+| [2659-make-array-empty](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2659-make-array-empty/) | Hard |
 | [2762-continuous-subarrays](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2762-continuous-subarrays/) | Medium |
 | [3477-fruits-into-baskets-ii](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3477-fruits-into-baskets-ii/) | Easy |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
@@ -1230,6 +1235,7 @@
 | [2560-house-robber-iv](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2560-house-robber-iv/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [2645-minimum-additions-to-make-valid-string](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2645-minimum-additions-to-make-valid-string/) | Medium |
+| [2659-make-array-empty](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2659-make-array-empty/) | Hard |
 | [2663-lexicographically-smallest-beautiful-string](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2663-lexicographically-smallest-beautiful-string/) | Hard |
 | [2811-check-if-it-is-possible-to-split-array](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2811-check-if-it-is-possible-to-split-array/) | Medium |
 | [2864-maximum-odd-binary-number](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2864-maximum-odd-binary-number/) | Easy |
@@ -1882,6 +1888,7 @@
 ## Binary Indexed Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2659-make-array-empty](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2659-make-array-empty/) | Hard |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/imrajeevnayan/leetcode-solution/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 | [3962-maximum-subarray-sum-after-at-most-k-swaps](https://github.com/imrajeevnayan/leetcode-solution/tree/main/3962-maximum-subarray-sum-after-at-most-k-swaps/) | Hard |
 ## Fermat's Little Theorem
